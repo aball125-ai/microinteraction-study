@@ -19,7 +19,7 @@ body { margin:0; color:var(--ink); background:var(--surface); font:1rem/1.5 Aria
 .specimen { padding:1.25rem; background:var(--paper); border:1px solid #ccc; border-radius:.5rem; }
 .action { display:inline-block; padding:.75rem 1rem; background:var(--brand); color:var(--paper); border-radius:.4rem; box-shadow:0 .2rem .4rem #0002; transition:background-color .2s ease, transform .2s ease; }
 .action::after { content:""; display:inline-block; width:5rem; height:.5rem; margin-left:.5rem; border-top:2px solid currentColor; border-right:2px solid currentColor; transform:rotate(45deg);}
-.action:hover { background-color:#68132f; transform:translateY(-2px);}
+.action:hover { background-color:var(--accent); transform:translateY(-2px);}
 .action:focus-visible { outline:3px solid var(--focus); outline-offset:4px;}
 .action:active { transform:translateY(1px);}
 .choices { margin:0; padding:0; border:0; }
@@ -29,7 +29,7 @@ body { margin:0; color:var(--ink); background:var(--surface); font:1rem/1.5 Aria
 .choice-title { font-weight:700; }
 .choice-help { color:#444; }
 .choice input:focus-visible + label { outline:3px solid var(--focus); outline-offset:3px;}
-.choice input:checked + label { border-color:var(--brand); box-shadow:0 0 0 2px var(--brand); background:linear-gradient(90deg,#fff5f8,#fff);}
+.choice input:checked + label { border-color:var(--accent); box-shadow:0 0 0 2px var(--brand); background:linear-gradient(90deg,#fffff5,#fff);}
 .choice input:checked + label::after { content:"Selected"; font-weight:700; color:var(--brand);}
 summary { cursor:pointer; font-weight:700; }
 summary:focus-visible { outline: 3px solid var(--focus); outline-offset: 3px;}

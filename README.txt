@@ -13,7 +13,7 @@ My Files:
 - README.txt: Project description and testing notes
 
 Viewing:
-Open the project folder in Visual Studio Code and run index.html using a live server.
+Open the project folder in Visual Studio Code and run index.html using a browser.
 
 Testing Notes:
 The page will be tested using pointer and keyboard input, reduced-motion settings, narrow screen widths, and browser zoom. The page should remain understandable without decorative effects or motion.
