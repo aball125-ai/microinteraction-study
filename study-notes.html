@@ -30,7 +30,7 @@
     </head>
     <body>
         <h1>Microinteraction Study Notes</h1>
-        <p><strong>Student:</strong> [Name] &nbsp; <strong>Study context:</strong> [Context]</p>
+        <p><strong>Student:</strong> Ashley Ball &nbsp; <strong>Study context:</strong> CSS demonstrating action, selection/status, and disclosure/confirmation feedback.</p>
         <h2>1. Purpose and semantic baseline</h2>
         <table>
             <tr>
@@ -41,21 +41,21 @@
             </tr>
             <tr>
                 <td>Action</td>
-                <td>[Response]</td>
-                <td>[Response]</td>
-                <td>[Response]</td>
+                <td>Communicate that an action is available and gives feedback when the person interacts with it.</td>
+                <td>>Native action control with a visible label, allowing users to identify and activate the action.</td>
+                <td>The action label and control stay available.</td>
             </tr>
             <tr>
                 <td>Selection/status</td>
-                <td>[Response]</td>
-                <td>[Response]</td>
-                <td>[Response]</td>
+                <td>Help users choose an option and understand which option is selected.</td>
+                <td>Native form input and associated label, supporting keyboard and pointer selection.</td>
+                <td>Options, labels, and the native selected state remain available.</td>
             </tr>
             <tr>
                 <td>Disclosure/confirmation</td>
-                <td>[Response]</td>
-                <td>[Response]</td>
-                <td>[Response]</td>
+                <td>Allow the person to reveal additional information and read a confirmation result.</td>
+                <td>Native disclosure element with summary and content.</td>
+                <td>The summary, disclosure content, and confirmation text remain available.</td>
             </tr>            
         </table>
         <h2>2. State map</h2>
@@ -68,39 +68,39 @@
             </tr>
             <tr>
                 <td>Default</td>
-                <td>[Response]</td>
-                <td>[Response]</td>
-                <td>[Response]</td>
+                <td>Action and selection/status</td>
+                <td>Visible control, label, and option layout.</td>
+                <td>The text labels identify each control and option.</td>
             </tr>
             <tr>
                 <td>Hover</td>
-                <td>[Response]</td>                    
-                <td>[Response]</td>
-                <td>[Response]</td>
+                <td>Action and selection/status</td>                    
+                <td>Yellow hover feedback makes interaction more noticeable.</td>
+                <td>The control's label remains visible, and hover is not the only way to identify the action.</td>
             </tr>
             <tr>
                 <td>Focus-visible</td>
-                <td>[Response]</td>
-                <td>[Response]</td>
-                <td>[Response]</td>
+                <td>Action, selection/status, and disclosure</td>
+                <td>Visible focus outline identifies the keyboard focus location.</td>
+                <td>The outline shape/position provide focus feedback, not just the color alone.</td>
             </tr>
             <tr>
                 <td>Active</td>
-                <td>[Response]</td>
-                <td>[Response]</td>
-                <td>[Response]</td>
+                <td>Action</td>
+                <td>Small transform gives feedback while the control is pressed.</td>
+                <td>The control remains labeled and usable.</td>
             </tr>
             <tr>
                 <td>Selected/checked</td>
-                <td>[Response]</td>
-                <td>[Response]</td>
-                <td>[Response]</td>
+                <td>Selection/status</td>
+                <td>Yellow selected state feedback, border, and selected status text.</td>
+                <td>The selected state is communicated with visible status text/border styling.</td>
             </tr>
             <tr>
                 <td>Open and status/result</td>
-                <td>[Response]</td>
-                <td>[Response]</td>
-                <td>[Response]</td>
+                <td>Disclosure/confirmation</td>
+                <td>Disclosure content opens and a confirmation message appears.</td>
+                <td>The confirmation message uses text to relay the result.</td>
             </tr>
         </table>
         <h2>3. Effects inventory</h2>
@@ -112,36 +112,36 @@
                 <th>MDN source</th>
             </tr>
             <tr>
-                <td>Pseudo-element</td>
-                <td>[Response]</td>
-                <td>[Response]</td>
-                <td>[URL]</td>
+                <td>Pseudo-element: .action::after</td>
+                <td>Adds a decorative arrow to suggest direction.</td>
+                <td>The arrow is a subtle decorative that shows the action label communicates the purpose.</td>
+                <td><a href="https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Selectors/::after">MDN ::after</a></td>
             </tr>
             <tr>
                 <td>Effect 1</td>
-                <td>[Response]</td>
-                <td>[Response]</td>
-                <td>[URL]</td>
+                <td>Add subtle depth to the selected option and confirmation area.</td>
+                <td>Text and status information stay available without the gradient.</td>
+                <td><a href="https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Values/gradient">MDN gradients</a></td>
             </tr>
             <tr>
                 <td>Effect 2</td>
-                <td>[Response]</td>
-                <td>[Response]</td>
-                <td>[URL]</td>
+                <td>Separate controls and confirmation areas from the background.</td>
+                <td>Borders and text provide structure if shadows are unavailable.</td>
+                <td><a href="https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/box-shadow">MDN box-shadow</a></td>
             </tr>
             <tr>
                 <td>Effect 3</td>
-                <td>[Response]</td>
-                <td>[Response]</td>
-                <td>[URL]</td>
+                <td>Shows small movement feedback during hover and active states.</td>
+                <td>Labels and control states remain understandable without movement.</td>
+                <td><a href="https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/transform">MDN transform</a></td>
             </tr>
         </table>
         <h2>4. Motion and CSS explanation</h2>
-        <p><strong>Transition 1:</strong> [Selector, trigger, explicit properties, duration/easing, and purpose]</p>
-        <p><strong>Transition 2:</strong> [Selector, trigger, explicit properties, duration/easing, and purpose]</p>
-        <p><strong>Keyframe animation:</strong> [Name, waypoints, trigger, iteration count, and purpose]</p>
-        <p><strong>Why these properties:</strong> [Connect choices to layout/paint/composition.]</p>
-        <p><strong>Reduced-motion alternative:</strong> [What is removed/replaced and how feedback remains.]</p>
+        <p><strong>Transition 1:</strong> .action uses an explicit background-color and transform transition. While Hover changes the background and moves the control slightly to show interaction feedback.</p>
+        <p><strong>Transition 2:</strong> .choice label uses explicit border-color and box-shadow transitions. Selecting an option makes the selected state easier to notice.</p>
+        <p><strong>Keyframe animation:</strong> confirmation-in uses a short finite animation when the disclosure opens. It changes opacity and transform to gently reveal the confirmation.</p>
+        <p><strong>Why these properties:</strong> Transform and opacity provide movement and reveal effects without changing the document layout. Color and shadow transitions provide goodvvisual feedback for the interaction states.</p>
+        <p><strong>Reduced-motion alternative:</strong> The prefers-reduced-motion media query removes transitions and the confirmation animation. Hover, focus, selected, open, and confirmation feedback remain available without movement.</p>
         <h2>5. Test record</h2>
         <table>
             <tr>
@@ -151,41 +151,41 @@
             </tr>
             <tr>
                 <td>Keyboard and focus</td>
-                <td>[Response]</td>
-                <td>[Response]</td>
+                <td>Keyboard navigation and visible focus states were tested.</td>
+                <td>Passed. Focus feedback was visible and controls were usable.</td>
             </tr>
             <tr>
                 <td>Pointer and no hover-only information</td>
-                <td>[Response]</td>
-                <td>[Response]</td>
+                <td>Pointer interaction and hover feedback were tested.</td>
+                <td>Technically passed, but I changed it to yellow hover feedback for better visibility and accessibility.</td>
             </tr>
             <tr>
                 <td>Reduced motion</td>
-                <td>[Response]</td>                    
-                <td>[Response]</td>
+                <td>Reduced motion was enabled in browser DevTools and the browser was then checked.</td>                    
+                <td>Passed. The page remained understandable without weird motion.</td>
             </tr>
             <tr>
                 <td>Narrow width and 200% zoom</td>
-                <td>[Response]</td>
-                <td>[Response]</td>
+                <td>The page was checked at a narrow width and at 200% zoom.</td>
+                <td>Passed. The content remained usable.</td>
             </tr>
             <tr>
                 <td>Effects/CSS unavailable</td>
-                <td>[Response]</td>
-                <td>[Response]</td>
+                <td>The page remained understandable and functional when visual effects were turned off. The action link, study format selection, and disclosure still worked.</td>
+                <td>Passed. The labels, selection, and confirmation remained clear without relying on decorative effects.</td>
             </tr>
             <tr>
                 <td>Performance recording</td>
-                <td>[Response]</td>
-                <td>[Response]</td>
+                <td>The page was tested for browser performance.</td>
+                <td>Passed. No performance issue was reported during testing. CSS and HTML Validators also Passed.</td>
             </tr>
         </table>
-        <p><strong>Screenshot filenames and what each proves:</strong> [Response]</p>
-        <p><strong>Repair and retest summary:</strong> [Response]</p>
+        <p><strong>Screenshot filenames and what each proves:</strong> 320width.png shows the page layout at a 320px viewport width, with readable content and no horizontal overflow. hover_transition.png shows the action control changing to yellow and moving smoothly on hover. Both tests passed.</p>
+        <p><strong>Repair and retest summary:</strong> I changed the hover color and selected-state feedback to yellow to make them easier to notice to improve my accessibility for the page. I also improved some wording to make the controls and instructions more accessible.</p>
         <h2>6. AI disclosure</h2>
-        <p><strong>Tool and purpose, or none:</strong> [Response]</p>
-        <p><strong>Prompt/task:</strong> [Response]</p>
-        <p><strong>Accepted, changed, or rejected output:</strong> [Response]</p>
-        <p><strong>How I verified it with sources and tests:</strong> [Response]</p>
+        <p><strong>Tool and purpose, or none:</strong> ChatGPT was used to clean up wording in the testing results and study notes, it also suggested a microinteraction effect, and propose CSS syntax. The HTML, CSS, design, and testing were completed all independently on my own.</p>
+        <p><strong>Prompt/task:</strong> ChatGPT was asked to help clarify testing documentation, suggest an effect for the microinteraction study, and provide CSS syntax suggestions.</p>
+        <p><strong>Accepted, changed, or rejected output:</strong> I accepted some selected suggestions, including using currentColor for the decorative arrow, CSS transition and effect syntax, and wording improvements for the testing results and study notes. I reviewed and adapted the suggestions to fit my own design and to meet the assignment requirements.</p>
+        <p><strong>How I verified it with sources and tests:</strong> I independently completed all required tests, checked the page in my browser, tested the interactions and responsive layout, and used HTML and CSS validators. I verified that the page remained functional/readable, including at 320px width, with hover and transition effects, and with effects unavailable.</p>
     </body>
 </html>
